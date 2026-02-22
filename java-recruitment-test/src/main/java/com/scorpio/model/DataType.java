@@ -1,6 +1,7 @@
 package com.scorpio;
 
 import com.fasterxml.jackson.annotation.JsonValue;
+
 import lombok.Getter;
 
 @Getter
