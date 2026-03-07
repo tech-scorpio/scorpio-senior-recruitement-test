@@ -1,4 +1,4 @@
-package com.scorpio;
+package com.scorpio.schema;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -11,4 +11,7 @@ public class Measure {
     private String name;
 
     private DataType dataType;
+
+    /** Valeur de la mesure (représentation texte, ex. "22.5", "true"). */
+    private String value;
 }

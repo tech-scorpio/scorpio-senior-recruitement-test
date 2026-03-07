@@ -1,0 +1,19 @@
+{
+  "id": 1,
+  "name": "root",
+  "measures": [],
+  "categories": [
+    {
+      "id": 2,
+      "name": "PAC-1",
+      "measures": [
+        {
+          "id": 10,
+          "name": "Heating setpoint 1",
+          "dataType": "Float"
+        }
+      ],
+      "categories": []
+    }
+  ]
+}
