@@ -1,4 +1,4 @@
-package com.scorpio;
+package com.scorpio.model;
 
 import lombok.Getter;
 import lombok.Setter;

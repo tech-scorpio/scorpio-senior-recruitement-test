@@ -1,4 +1,4 @@
-package com.scorpio;
+package com.scorpio.model;
 
 import com.fasterxml.jackson.annotation.JsonValue;
 import lombok.Getter;
